@@ -1,4 +1,4 @@
-![Foundation-Establishment-DSA banner](<img width="2096" height="1184" alt="supriyokanrar626-sketch-ei-ta-amr-github-user-name" src="https://github.com/user-attachments/assets/4a5e4207-b92f-489f-8d10-8be0baf2a9ae" />)
+<img width="2096" height="1184" alt="supriyokanrar626-sketch-ei-ta-amr-github-user-name" src="https://github.com/user-attachments/assets/4a5e4207-b92f-489f-8d10-8be0baf2a9ae" />
 
 # Foundation-Establishment-DSA
 
